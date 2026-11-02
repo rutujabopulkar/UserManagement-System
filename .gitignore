@@ -1,0 +1,23 @@
+
+# Backend
+**/bin/
+**/obj/
+**/appsettings.Development.json
+**/secrets.json
+
+# Frontend
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs
+*.log
+
+UserManagement.Api/appsettings.json
